@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> News — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"> <span class="brand-sub">News Pro</span></div>
+    <nav>
+      <a href="index.html" class="nav-active">Home</a>
+      <a href="login.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <div class="left">
+        <input id="search" class="search" placeholder="Cerca notizie..." />
+        <select id="categoryFilter" class="select">
+          <option value="">Tutte le categorie</option>
+        </select>
+        <select id="sortBy" class="select">
+          <option value="newest">Più recenti</option>
+          <option value="oldest">Più vecchie</option>
+          <option value="title">Titolo A→Z</option>
+        </select>
+      </div>
+      <div class="right">
+        <button id="themeToggle" class="btn-ghost">Theme</button>
+      </div>
+    </section>
+
+    <section id="news-list" class="news-grid"></section>
+  </main>
+
+  <!-- modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close">✕</button>
+      <img id="modalImg" alt="" class="modal-img"/>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+
+      <section id="commentsSection">
+        <h4>Commenti</h4>
+        <div id="commentsList"></div>
+        <form id="commentForm" class="comment-form">
+          <input name="name" placeholder="Nome (opzionale)"/>
+          <textarea name="message" placeholder="Scrivi un commento..." required></textarea>
+          <button type="submit" class="btn-primary">Invia</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <small> News Pro • Demo • File-based</small>
+  </footer>
+
+  <template id="cardTemplate">
+    <article class="card">
+      <div class="card-media">
+        <img class="card-img" alt="immagine"/>
+        <div class="card-tag"></div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title"></h3>
+        <p class="card-desc"></p>
+        <div class="card-meta">
+          <span class="card-author"></span>
+          <time class="card-time"></time>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
+ 

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> News — Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"> <span class="brand-sub">News Admin</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="admin.html" class="nav-active">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container admin-container">
+    <section class="admin-panel">
+      <h2>Nuova News</h2>
+      <form id="newsForm" class="form" enctype="multipart/form-data">
+        <label>Titolo<input name="title" required></label>
+        <label>Descrizione<textarea name="description" rows="6" required></textarea></label>
+        <label>Categoria
+          <input name="category" placeholder="Es: Apple, Eventi, Tech">
+        </label>
+        <label>Autore<input name="author" placeholder="Redazione"></label>
+        <label>Immagine<input type="file" name="image" accept="image/*"></label>
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Pubblica</button>
+          <button id="clearAll" type="button" class="btn-danger">Cancella tutte</button>
+        </div>
+      </form>
+
+      <hr/>
+
+      <h3>News pubblicate</h3>
+      <div id="adminList"></div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+# Dipendenze
+node_modules/
+package-lock.json
+
+# Variabili d'ambiente (IMPORTANTE - contiene password e chiavi API)
+.env
+.env.local
+.env.production
+
+# File di database locali (dati dinamici)
+news.json
+comments.json
+
+# Upload di immagini locali
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.svg
+
+# Log
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Build e cache
+dist/
+build/
+.cache/
+.parcel-cache/
+
+# File temporanei
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Coverage e test
+coverage/
+.nyc_output/
